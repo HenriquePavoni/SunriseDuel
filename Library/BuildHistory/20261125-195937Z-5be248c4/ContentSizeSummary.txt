@@ -1,0 +1,29 @@
+-------------------------------------------------------------------------------
+Build Report - Content Size Statistics
+Serialized File count                      6
+Resource file count                        2
+Object count                             576
+Serialized Files                     849.4 kb	   3.5%
+Serialized Files Headers              20.3 kb	   0.1%
+Resource data (Texture,Audio...)      23.2 mb	  96.5%
+Total build size                      24.0 mb
+
+Largest Types:
+    22.7 mb	  94.5% Texture2D
+   512.2 kb	   2.1% Cubemap
+   362.4 kb	   1.5% Shader
+   344.2 kb	   1.4% TextRendering::Font
+
+Largest Assets:
+     4.0 mb	  16.7% Assets/Sprites/sun.png
+     3.6 mb	  14.9% Assets/Sprites/cowboy_body.png
+     3.6 mb	  14.9% Assets/Sprites/muzzle_flash.png
+     3.6 mb	  14.9% Assets/Sprites/cowboy_arm.png
+     2.2 mb	   9.2% Assets/Sprites/ridge_far.png
+     1.5 mb	   6.1% Assets/Sprites/ridge_near.png
+     1.0 mb	   4.3% Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset
+   600.8 kb	   2.4% Assets/Sprites/cactus.png
+   522.8 kb	   2.1% Resources/unity_builtin_extra
+   352.4 kb	   1.4% Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile.shader
+   344.5 kb	   1.4% Assets/TextMesh Pro/Fonts/LiberationSans.ttf
+-------------------------------------------------------------------------------

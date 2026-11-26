@@ -1,0 +1,11 @@
+<linker>
+	<assembly fullname="Assembly-CSharp" ignoreIfMissing="1">
+		<type fullname="DuelGame">
+			<method name="BackToMenu"/>
+			<method name="PlayAgain"/>
+		</type>
+		<type fullname="MenuController">
+			<method name="StartDuel"/>
+		</type>
+	</assembly>
+</linker>
